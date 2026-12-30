@@ -18,6 +18,8 @@ package android.security.postprocessor;
 
 import android.security.postprocessor.CertificateChain;
 
+/** @hide */
+
 interface IKeystoreCertificatePostProcessor {
     /**
      * Allows implementing services to process the keystore certificates after the certificate
