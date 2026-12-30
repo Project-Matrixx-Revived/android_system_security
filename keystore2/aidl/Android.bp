@@ -128,7 +128,7 @@ aidl_interface {
     unstable: true,
     backend: {
         java: {
-            enabled: false,
+            enabled: true,
         },
         cpp: {
             enabled: false,
